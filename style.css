@@ -144,3 +144,9 @@ footer a:hover { color: var(--ink); }
 .timeline .at { display: block; color: var(--muted); font-size: .95rem; }
 .timeline p { margin: 6px 0 0; color: #c9c9c9; font-size: 1rem; }
 @media (max-width: 700px) { .timeline li { grid-template-columns: 1fr; gap: 4px; } }
+@media (max-width: 600px) {
+  .card .pic { aspect-ratio: 4 / 3; }
+  .card .num { top: 12px; left: 12px; font-size: .8rem; padding: 5px 10px; }
+  .card .tags { left: 12px; right: 12px; bottom: 12px; gap: 6px; }
+  .card .tags span:nth-child(n+4) { display: none; }
+}

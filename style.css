@@ -204,3 +204,19 @@ footer a:hover { color: var(--ink); }
 .doc .next b { grid-column: 1; font-size: 1.25rem; }
 .doc .next svg { grid-row: 1 / span 2; grid-column: 2; width: 22px; height: 22px; color: var(--accent); }
 @media (max-width: 600px) { .doc td:not(:first-child), .doc th:not(:first-child) { white-space: normal; } .doc .pull { font-size: 1.2rem; } }
+.doc .ledger { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; margin: 34px 0; }
+.doc .ledger .rule { font-size: 1.3rem; color: var(--ink); font-weight: 600; margin: 4px 0 18px; }
+.doc .ledger .rule em { color: var(--accent); font-style: normal; }
+.doc .ledger label { display: block; color: #d6d6d6; margin-bottom: 10px; }
+.doc .ledger label b { color: var(--accent); }
+.doc .ledger input[type=range] { width: 100%; accent-color: var(--accent); margin: 0 0 20px; }
+.doc .ledger .out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
+.doc .ledger .out div { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.doc .ledger .out .owed { border-color: var(--accent); }
+.doc .ledger .out b { display: block; font-size: 1.5rem; color: var(--ink); }
+.doc .ledger .out span { color: var(--muted); font-size: .9rem; }
+.doc .ledger .bar { display: grid; grid-template-columns: 96px 1fr 60px; align-items: center; gap: 12px; margin-bottom: 8px; color: #d6d6d6; font-size: .95rem; }
+.doc .ledger .bar i { display: block; height: 10px; border-radius: 99px; background: var(--accent); transition: width .2s; }
+.doc .ledger .bar b { text-align: right; color: var(--ink); }
+.doc .ledger .note { margin: 12px 0 0; }
+@media (max-width: 600px) { .doc .ledger .out { grid-template-columns: 1fr; } }
